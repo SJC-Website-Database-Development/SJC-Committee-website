@@ -1,4 +1,4 @@
 ---
-title: Christmas Mass
-date: 2026-12-25T10:00:00.000-04:00
+title: New Year's Mass
+date: 2026-12-31T16:00:00.000-04:00
 ---
